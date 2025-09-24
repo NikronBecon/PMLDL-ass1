@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Data (reproducible via scripts)
+data/raw/
+data/processed/
+
+# Local logs
+services/airflow/logs/
+*.log
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Streamlit cache
+**/.streamlit/
+**/.cache/

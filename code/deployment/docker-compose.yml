@@ -1,0 +1,22 @@
+services:
+  api:
+    build:
+      context: ../..                 # корень репозитория
+      dockerfile: code/deployment/api/Dockerfile
+    ports:
+      - "8000:8000"
+    volumes:
+      - ../../models:/app/models:ro  # модель монтируем томом
+    restart: unless-stopped
+
+  app:
+    build:
+      context: ../..
+      dockerfile: code/deployment/app/Dockerfile
+    environment:
+      - STREAMLIT_API_URL=http://api:8000
+    ports:
+      - "8501:8501"
+    depends_on:
+      - api
+    restart: unless-stopped

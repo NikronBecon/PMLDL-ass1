@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+pydantic
+numpy
+pandas
+streamlit
+requests
+python-multipart
+Pillow
+torch
+torchvision
+joblib
+datasets
+tqdm
+datasets
+pillow
+tensorflow-datasets
